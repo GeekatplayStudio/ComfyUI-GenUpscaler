@@ -166,7 +166,7 @@ class GAPColorMatch:
     RETURN_TYPES = ("IMAGE",)
     RETURN_NAMES = ("image",)
     FUNCTION = "match"
-    CATEGORY = "Geekatplay/GenUpscale"
+    CATEGORY = "Geekatplay Studio - Vladimir Chopine/GenUpscale"
     DESCRIPTION = ("GPU color transfer with detail-preserving 'wavelet' and "
                    "spatially-aware 'local' modes. Replacement for the deprecated "
                    "KJNodes ColorMatch, no external dependencies. "

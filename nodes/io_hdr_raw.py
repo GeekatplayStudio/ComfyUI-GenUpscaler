@@ -164,7 +164,7 @@ class GAPLoadHDRAny:
     RETURN_TYPES = ("IMAGE", "IMAGE", "STRING")
     RETURN_NAMES = ("image", "image_hdr", "info")
     FUNCTION = "load_image"
-    CATEGORY = "Geekatplay/GenUpscale"
+    CATEGORY = "Geekatplay Studio - Vladimir Chopine/GenUpscale"
     DESCRIPTION = ("Loads OpenEXR (.exr), Adobe DNG RAW (.dng), Radiance (.hdr), and 16-bit TIFF files. "
                    "Outputs standard IMAGE (0..1) and un-clamped IMAGE_HDR float tensors. "
                    "by Geekatplay Studio / Vladimir Chopine - https://www.geekatplay.com")
@@ -286,7 +286,7 @@ class GAPSaveHDRAny:
     RETURN_TYPES = ()
     FUNCTION = "save_image"
     OUTPUT_NODE = True
-    CATEGORY = "Geekatplay/GenUpscale"
+    CATEGORY = "Geekatplay Studio - Vladimir Chopine/GenUpscale"
     DESCRIPTION = ("Saves images directly to OpenEXR (.exr), Adobe DNG (.dng), Radiance (.hdr), "
                    "or 16-bit TIFF format. by Geekatplay Studio / Vladimir Chopine - https://www.geekatplay.com")
 

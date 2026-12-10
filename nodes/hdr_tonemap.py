@@ -70,7 +70,7 @@ class GAPHDRTonemap:
     RETURN_TYPES = ("IMAGE", "STRING")
     RETURN_NAMES = ("image", "info")
     FUNCTION = "process"
-    CATEGORY = "Geekatplay/GenUpscale"
+    CATEGORY = "Geekatplay Studio - Vladimir Chopine/GenUpscale"
     DESCRIPTION = ("HDR dynamic range enhancement & state-of-the-art AgX Filmic tonemapper. "
                    "Prevents highlight burning & hue skewing on GPU. "
                    "by Geekatplay Studio / Vladimir Chopine - https://www.geekatplay.com")

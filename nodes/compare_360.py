@@ -25,7 +25,7 @@ class GAP360CompareViewer:
     RETURN_TYPES = ()
     FUNCTION = "compare"
     OUTPUT_NODE = True
-    CATEGORY = "Geekatplay/GenUpscale"
+    CATEGORY = "Geekatplay Studio - Vladimir Chopine/GenUpscale"
     DESCRIPTION = ("Interactive 360° Equirectangular Compare Viewer with draggable split slider "
                    "and real-time click-and-drag panorama camera navigation. "
                    "by Geekatplay Studio / Vladimir Chopine")

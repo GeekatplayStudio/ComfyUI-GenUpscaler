@@ -23,7 +23,7 @@ class GAPTilePlanner:
     RETURN_TYPES = ("INT", "INT", "INT", "INT", "INT", "STRING")
     RETURN_NAMES = ("tile_width", "tile_height", "padding", "mask_blur", "grid_tiles", "info")
     FUNCTION = "plan"
-    CATEGORY = "Geekatplay/GenUpscale"
+    CATEGORY = "Geekatplay Studio - Vladimir Chopine/GenUpscale"
 
     @staticmethod
     def _snap(v, step=64):

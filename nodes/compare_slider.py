@@ -28,7 +28,7 @@ class GAPCompareSlider:
     RETURN_TYPES = ()
     FUNCTION = "compare"
     OUTPUT_NODE = True
-    CATEGORY = "Geekatplay/GenUpscale"
+    CATEGORY = "Geekatplay Studio - Vladimir Chopine/GenUpscale"
     DESCRIPTION = ("Before/after comparer with a draggable split slider. "
                    "Drag anywhere on the preview to move the divider. "
                    "by Geekatplay Studio / Vladimir Chopine")

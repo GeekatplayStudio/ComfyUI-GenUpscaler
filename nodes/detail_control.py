@@ -42,7 +42,7 @@ class GAPDetailControl:
     RETURN_TYPES = ("FLOAT", "FLOAT", "FLOAT", "INT", "FLOAT", "FLOAT", "STRING")
     RETURN_NAMES = ("denoise", "cn_strength", "detail_daemon", "steps", "cfg", "cn_end_percent", "info")
     FUNCTION = "compute"
-    CATEGORY = "Geekatplay/GenUpscale"
+    CATEGORY = "Geekatplay Studio - Vladimir Chopine/GenUpscale"
 
     def compute(self, preset, creativity, model_family, upscale_factor):
         c = self.PRESETS.get(preset, -1.0)

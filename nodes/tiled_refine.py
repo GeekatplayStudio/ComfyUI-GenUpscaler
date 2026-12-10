@@ -129,7 +129,7 @@ class GAPTiledRefine:
     RETURN_TYPES = ("IMAGE", "STRING")
     RETURN_NAMES = ("image", "info")
     FUNCTION = "refine"
-    CATEGORY = "Geekatplay/GenUpscale"
+    CATEGORY = "Geekatplay Studio - Vladimir Chopine/GenUpscale"
     DESCRIPTION = ("Tiled generative refiner with continuous feathered blending "
                    "(no seam-fix pass needed), batched tile sampling and per-tile "
                    "ControlNet cropping. by Geekatplay Studio / Vladimir Chopine")

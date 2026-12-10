@@ -33,7 +33,7 @@ class GAPDetailDaemon:
     RETURN_TYPES = ("MODEL", "STRING")
     RETURN_NAMES = ("model", "info")
     FUNCTION = "apply"
-    CATEGORY = "Geekatplay/GenUpscale"
+    CATEGORY = "Geekatplay Studio - Vladimir Chopine/GenUpscale"
     DESCRIPTION = ("Frequency-decoupled Detail Booster. Injects high-frequency micro-textures "
                    "(skin pores, fabric weave, foliage) into diffusion samplers. "
                    "by Geekatplay Studio / Vladimir Chopine")

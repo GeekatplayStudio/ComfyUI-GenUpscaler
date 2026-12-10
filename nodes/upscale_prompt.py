@@ -47,7 +47,7 @@ class GAPUpscalePrompt:
     RETURN_TYPES = ("STRING", "STRING")
     RETURN_NAMES = ("positive", "negative")
     FUNCTION = "build"
-    CATEGORY = "Geekatplay/GenUpscale"
+    CATEGORY = "Geekatplay Studio - Vladimir Chopine/GenUpscale"
 
     def build(self, content_type, subject_hint, extra_negative):
         parts = [BASE_POSITIVE]

@@ -104,7 +104,7 @@ class GAP360TilePlanner:
     RETURN_TYPES = ("INT", "INT", "INT", "INT", "INT", "STRING")
     RETURN_NAMES = ("tile_width", "tile_height", "padding", "mask_blur", "grid_tiles", "info")
     FUNCTION = "plan"
-    CATEGORY = "Geekatplay/GenUpscale"
+    CATEGORY = "Geekatplay Studio - Vladimir Chopine/GenUpscale"
 
     @staticmethod
     def _snap(v, step=64):
@@ -164,7 +164,7 @@ class GAP360TiledRefine:
     RETURN_TYPES = ("IMAGE", "STRING")
     RETURN_NAMES = ("image", "info")
     FUNCTION = "refine"
-    CATEGORY = "Geekatplay/GenUpscale"
+    CATEGORY = "Geekatplay Studio - Vladimir Chopine/GenUpscale"
     DESCRIPTION = ("360 Equirectangular Tiled Generative Refiner. "
                    "Uses circular horizontal padding to guarantee a perfectly "
                    "seamless 360° wrap boundary. by Geekatplay Studio / Vladimir Chopine")

@@ -114,7 +114,7 @@ class GAPDepthNormalGenerator:
     RETURN_TYPES = ("IMAGE", "IMAGE", "IMAGE", "STRING")
     RETURN_NAMES = ("depth", "normal", "curvature", "info")
     FUNCTION = "generate"
-    CATEGORY = "Geekatplay/GenUpscale"
+    CATEGORY = "Geekatplay Studio - Vladimir Chopine/GenUpscale"
     DESCRIPTION = ("Extracts true AI monocular 3D Depth Maps (Depth Anything v2), Tangent-Space Surface Normal Maps, "
                    "and Surface Curvature Maps directly on GPU. by Geekatplay Studio / Vladimir Chopine - https://www.geekatplay.com")
 
